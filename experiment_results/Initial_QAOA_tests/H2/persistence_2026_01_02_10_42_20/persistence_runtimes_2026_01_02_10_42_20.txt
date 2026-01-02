@@ -1,0 +1,12 @@
+Persistence runtimes (H2, ripser package) for 3qubit QAOA 
+Columns: start_ts | end_ts | N | p | points_used | time | ram_before_mb | ram_after_mb | notes
+Sampling method: Latin Hypercube Sampling
+2026-01-02T10:42:20.294136 | 2026-01-02T10:43:38.127266 | N=5000 | p=1 | points_used=1000 | time(H2): 0:01:17.833130 | ram_before_mb=n/a | ram_after_mb=n/a
+2026-01-02T10:43:38.127266 | 2026-01-02T10:44:51.183672 | N=5000 | p=2 | points_used=1000 | time(H2): 0:01:13.056406 | ram_before_mb=n/a | ram_after_mb=n/a
+2026-01-02T10:44:51.184172 | 2026-01-02T10:46:02.822591 | N=5000 | p=3 | points_used=1000 | time(H2): 0:01:11.638419 | ram_before_mb=n/a | ram_after_mb=n/a
+2026-01-02T10:46:02.823595 | 2026-01-02T10:47:16.135520 | N=10000 | p=1 | points_used=1000 | time(H2): 0:01:13.311925 | ram_before_mb=n/a | ram_after_mb=n/a
+2026-01-02T10:47:16.135520 | 2026-01-02T10:48:30.608758 | N=10000 | p=2 | points_used=1000 | time(H2): 0:01:14.473238 | ram_before_mb=n/a | ram_after_mb=n/a
+2026-01-02T10:48:30.609258 | 2026-01-02T10:49:46.543465 | N=10000 | p=3 | points_used=1000 | time(H2): 0:01:15.934207 | ram_before_mb=n/a | ram_after_mb=n/a
+2026-01-02T10:49:46.543465 | 2026-01-02T10:51:02.477808 | N=15000 | p=1 | points_used=1000 | time(H2): 0:01:15.934343 | ram_before_mb=n/a | ram_after_mb=n/a
+2026-01-02T10:51:02.478307 | 2026-01-02T10:52:12.081880 | N=15000 | p=2 | points_used=1000 | time(H2): 0:01:09.603573 | ram_before_mb=n/a | ram_after_mb=n/a
+2026-01-02T10:52:12.081880 | 2026-01-02T10:53:28.281748 | N=15000 | p=3 | points_used=1000 | time(H2): 0:01:16.199868 | ram_before_mb=n/a | ram_after_mb=n/a

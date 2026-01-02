@@ -1,0 +1,11 @@
+Persistence runtimes (H2, ripser package) for 3qubit QAOA 
+N = Number of sample points, Sampling method: Latin Hypercube Sampling
+N=5000, p=1, points_used=100, time(H2): 0:00:00.684780
+N=5000, p=2, points_used=100, time(H2): 0:00:00.138549
+N=5000, p=3, points_used=100, time(H2): 0:00:00.155910
+N=10000, p=1, points_used=100, time(H2): 0:00:00.215199
+N=10000, p=2, points_used=100, time(H2): 0:00:00.157564
+N=10000, p=3, points_used=100, time(H2): 0:00:00.163941
+N=15000, p=1, points_used=100, time(H2): 0:00:00.168266
+N=15000, p=2, points_used=100, time(H2): 0:00:00.186194
+N=15000, p=3, points_used=100, time(H2): 0:00:00.239889

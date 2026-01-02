@@ -1,0 +1,4 @@
+Persistence runtimes (H2, ripser package) for 3qubit QAOA 
+Columns: start_ts | end_ts | N | p | points_used | time | ram_before_mb | ram_after_mb | notes
+Sampling method: Latin Hypercube Sampling
+2026-01-02T10:53:43.555699 | 2026-01-02T10:54:59.337583 | N=5000 | p=1 | points_used=1000 | time(H2): 0:01:15.781884 | ram_before_mb=178.50 | ram_after_mb=188.28
